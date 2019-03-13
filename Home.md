@@ -1,3 +1,3 @@
-**Nama : Sanditio Widad**
-**NIM : D11161062**
+**Nama : Sanditio Widad**<br>
+**NIM : D11161062**<br>
 **Kelas : IF6B**
